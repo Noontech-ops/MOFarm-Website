@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOFarm — Methane Capture with Metal-Organic Frameworks</title>
+  <meta name="description" content="MOFarm: using Metal-Organic Frameworks to capture methane emissions from dairy farms. UC Berkeley research.">
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d27;
+      --text: #e4e6eb;
+      --text-muted: #9ba1b0;
+      --accent: #6c9bff;
+      --accent-hover: #8db3ff;
+      --border: #2a2d3a;
+    }
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --bg: #f8f9fb;
+        --surface: #ffffff;
+        --text: #1a1d27;
+        --text-muted: #5a6072;
+        --accent: #3b6fd4;
+        --accent-hover: #2a5bbf;
+        --border: #d8dbe3;
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #0f1117;
+      --surface: #1a1d27;
+      --text: #e4e6eb;
+      --text-muted: #9ba1b0;
+      --accent: #6c9bff;
+      --accent-hover: #8db3ff;
+      --border: #2a2d3a;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 16px;
+    }
+    main {
+      max-width: 640px;
+      width: 100%;
+      margin: 80px auto;
+    }
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 40px;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    section h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    section p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { color: var(--accent-hover); }
+    .links {
+      display: flex;
+      gap: 12px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+    .links a {
+      display: inline-block;
+      padding: 8px 18px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.9rem;
+      transition: border-color 0.2s;
+    }
+    .links a:hover { border-color: var(--accent); }
+    footer {
+      margin-top: auto;
+      padding: 24px 0;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>MOFarm</h1>
+    <p class="subtitle">Methane capture in dairy farming with Metal-Organic Frameworks</p>
+
+    <section>
+      <h2>About the Project</h2>
+      <p>MOFarm investigates using Metal-Organic Frameworks (MOFs) to capture methane emissions from dairy barns. By combining computational fluid dynamics (CFD) with materials science, the project models barn ventilation patterns and optimizes placement and selection of MOF-based capture systems to reduce agricultural greenhouse gas emissions.</p>
+    </section>
+
+    <section>
+      <h2>Approach</h2>
+      <p>2D CFD simulations model airflow and methane dispersion inside dairy barns. MOF adsorbents are placed at strategic locations informed by these simulations. The goal is a practical, low-cost methane mitigation strategy for small and mid-sized dairy operations.</p>
+    </section>
+
+    <section>
+      <h2>Resources</h2>
+      <div class="links">
+        <a href="https://github.com/Noontech-ops/mofarm-cfd">CFD Simulation Code</a>
+        <a href="https://github.com/Noontech-ops">All Projects</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>UC Berkeley Research</footer>
+</body>
+</html>
